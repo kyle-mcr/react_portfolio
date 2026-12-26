@@ -6,30 +6,30 @@
     "image":"profilepic.jpg",
     "bio":"I am a full stack developer whose background emphasizes communication and interpersonal skills. I use online resources, teamwork and internal drive to accomplish tasks in the cleanest and most efficient manner available.",
     "contactmessage":"If you are a business seeking a web presence or an employer looking to hire, please feel free to reach out!",
-    "email": "kylemcreynolds92@gmail.com",
-    "phone": "Please Email Me:",
+    "email": "",
+    "phone": "",
     "address":{
-      "street":"Los Gatos CA, 95030",
+      "street":"",
       "city":"San Francisco Bay Area",
       "state":"",
       "zip": ""
     },
     "website": "http://www.kylemcreynolds-dev.com",
-    "resumedownload":"https://drive.google.com/file/d/1QqtZhvuUdgPskRPUYlLH4pM-Rs1nXTqa/view?usp=sharing",
+    "resumedownload":"https://shushhh.com/",
     "social":[
       {
         "name":"linkedin",
-        "url":"https://www.linkedin.com/in/kylemcreynolds1/",
+        "url":"https://www.linkedin.com/",
         "className":"fa fa-linkedin"
       },
       {
         "name":"instagram",
-        "url":"https://www.instagram.com/kmcreynoldz/",
+        "url":"https://www.instagram.com/code/",
         "className":"fa fa-instagram"
       },
       {
         "name":"facebook",
-        "url":"mailto:kylemcreynolds92@gmail.com",
+        "url":"mailto:blank@mail.com",
         "className":"fa fa-envelope"
       },
       {
